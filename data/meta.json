@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:42:40.021492+00:00",
+  "generated_at": "2026-12-08T11:47:55.957757+00:00",
   "source": "Binance BTCUSDT spot + USD-M funding",
   "model": "JLST (2025, RFS) reversal-momentum composite, BTC-adapted",
   "timeframes": [
@@ -7,5 +7,5 @@
     "weekly",
     "monthly"
   ],
-  "funding_days": 2524
+  "funding_days": 2525
 }
